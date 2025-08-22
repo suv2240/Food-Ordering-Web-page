@@ -1,0 +1,111 @@
+.footer {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #f1f5f9;
+  padding: 3rem 2rem 1.5rem;
+  border-top-left-radius: 2rem;
+  border-top-right-radius: 2rem;
+  box-shadow: 0 -8px 20px rgba(0,0,0,0.3);
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer_top {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-top: 0.5rem;
+}
+
+.footer_content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer_section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #f9fafb;
+  position: relative;
+}
+
+.footer_section h3::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  position: absolute;
+  bottom: -6px;
+  left: 0;
+  border-radius: 2px;
+}
+
+.footer_section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer_section ul li {
+  margin: 0.5rem 0;
+}
+
+.footer_section ul li a {
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+}
+
+.footer_section ul li a:hover {
+  color: #ff6a00;
+}
+
+.footer_section p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.social_icons {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.social_icons a {
+  width: 40px;
+  height: 40px;
+  background: #334155;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f1f5f9;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.social_icons a:hover {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  transform: scale(1.1);
+}
+
+.footer_bottom {
+  text-align: center;
+  border-top: 1px solid #334155;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
